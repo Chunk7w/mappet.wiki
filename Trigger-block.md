@@ -9,7 +9,7 @@
 
 ![触发方块](https://gitee.com/chunk7/c7-img-holder/raw/master/mappet-wiki/Trigger-Block.png)
 
-### 找到触发方块
+### 搜寻触发方块
 
 由于触发方块属于不可见的固体方块，在编辑地图的时候要找到它们会比较困难。不过，你可以在启用 F3 调试界面的时候，找到触发方块的位置（黄色方块）。
 
