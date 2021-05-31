@@ -3,13 +3,13 @@
 
 ## 获取 NPC 工具
 
-要获取 NPC 工具，打开 Mappet 的创造模式标签，并拿取 NPC 工具物品即可。
+要获取 NPC 工具，打开 Mappet 的创造模式物品菜单，并拿取 NPC 工具物品即可。
 
 ![NPC 工具](https://gitee.com/chunk7/c7-img-holder/raw/master/mappet-wiki/NPC-Tool.png)
 
 ## 配置 NPC 工具
 
-在你从创造模式标签中得到了一个全新的工具后，首先，你需要对着空气右键来配置这个工具。这时，就会出现一个这样的菜单：
+在你从创造模式物品菜单中得到了一个全新的工具后，首先，你需要对着空气右键来配置这个工具。这时，就会出现一个这样的菜单：
 
 ![NPC 工具界面](https://gitee.com/chunk7/c7-img-holder/raw/master/mappet-wiki/NPC-Tool-Screen.png)
 
