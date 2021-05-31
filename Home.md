@@ -4,4 +4,6 @@ Mappet 是一个 Minecraft 模组（适用于1.12.2），它提供了一套用�
 
 特别鸣谢 Jvonlins、Centryfuga 以及 CustomNPCs Forever VK 社区提议开发了本模组，并指导了这一设想，感谢 Andruxioid 为模组起的名字（Mappet）以及俄语 Wiki！😊
 
+中文 Wiki 由 Chunk7 翻译 ~~我感谢我自己~~
+
 其他语言：[English](https://github.com/mchorse/mappet/wiki) | [Russian](https://github.com/Andruxioid/mappet_ru/wiki)
