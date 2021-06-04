@@ -31,6 +31,6 @@
 ## 杂项
 
 * [命令](./Commands)
-* [检测器](./Checker)
+* [监测器](./Checker)
 * [触发器](./Trigger)
 * [Mappet 目标选择器](./Mappet-target-selectors)
