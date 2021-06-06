@@ -7,7 +7,7 @@
 
 你可以在 Mappet 的创造模式物品栏获取触发方块。
 
-![触发方块](https://gitee.com/chunk7/c7-img-holder/raw/master/mappet-wiki/Trigger-Block.png)
+![触发方块](https://i.loli.net/2021/06/06/zib2W3tcLyI5XGB.png)
 
 ### 搜寻触发方块
 
@@ -15,13 +15,13 @@
 
 该方法仅适用于 **创造模式**。
 
-![触发方块在 F3 模式下的效果](https://gitee.com/chunk7/c7-img-holder/raw/master/mappet-wiki/F3.png)
+![触发方块在 F3 模式下的效果](https://i.loli.net/2021/06/06/TbRrcKIG4ehyLgH.png)
 
 ## 配置
 
 要对触发方块进行配置，需要将方块放置到某处，并对着它右键。你将会看到如下界面：
 
-![触发方块配置界面](https://gitee.com/chunk7/c7-img-holder/raw/master/mappet-wiki/Trigger-Block-config.png)
+![触发方块配置界面]![](https://i.loli.net/2021/06/06/Urmj24xiv9Td3gh.png)
 
 ### 左键与右键点击触发器
 

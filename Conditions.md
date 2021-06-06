@@ -12,7 +12,7 @@
 
 假设我们有以下几个条件：
 
-![一个简单的条件](https://gitee.com/chunk7/c7-img-holder/raw/master/mappet-wiki/Simple-Condition.png)
+![一个简单的条件](https://i.loli.net/2021/06/06/pAboITMWVw8tqCS.png)
 
 默认情况下，可以把该条件读作：
 
@@ -31,7 +31,7 @@
 
 不过，如果你想让玩家拿着草块，或者时间应该为白天，这种情况下，需要将「白天？」语句块标记为 *或(OR)* 语句，如图所示：
 
-![标记为或门](https://gitee.com/chunk7/c7-img-holder/raw/master/mappet-wiki/Marking-OR.png)
+![标记为或门](https://i.loli.net/2021/06/06/gAfC4ILHcelkK86.png)
 
 这样一来，如果玩家拿着草块，或者时间是白天，该条件便会发送一个肯定的结果。可以把它读作：
 
@@ -39,7 +39,7 @@
 
 ❗ 按钮用于反转一个语句块返回的结果，所以，如果我们选择「拿着草方块」语句块，并启用反转功能：
 
-![标记为非门](https://gitee.com/chunk7/c7-img-holder/raw/master/mappet-wiki/Marking-NOT.png)
+![标记为非门](https://i.loli.net/2021/06/06/BXdIyQ4nF1msx5M.png)
 
 这样一来，条件就可以读作：
 
@@ -53,11 +53,11 @@
 
 当监测器模块被切换至 **条件** 状态时（出现 **编辑条件...** 按钮的时候），点击 **编辑条件...** 按钮，即可打开条件编辑器模块：
 
-![空白的条件编辑器](https://gitee.com/chunk7/c7-img-holder/raw/master/mappet-wiki/Conditionn-Editor.png)
+![空白的条件编辑器](https://i.loli.net/2021/06/06/d5I6AQSDG7e2Pr3.png)
 
 在显示 **右击此处...** 的区域右键，并选择 **添加条件...**，即可开始添加条件。可以试着添加一个「世界时间」的条件语句块。添加好后，你可以在左侧查看条件语句块列表，而右侧的，是条件语句块编辑器。
 
-![条件编辑器](https://gitee.com/chunk7/c7-img-holder/raw/master/mappet-wiki/Conditionn-Editor-withSth.png)
+![条件编辑器](https://i.loli.net/2021/06/06/vGNWZkcVtjeOxAm.png)
 
 此时再进行右键，则可以对条件进行移除、拷贝和粘贴。如果列表中存在多个条件语句块，则可以拖拽它们来进行排序。
 

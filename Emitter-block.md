@@ -6,17 +6,17 @@
 
 你可以在 Mappet 的创造模式物品菜单中获取发射器方块。
 
-![发射器方块](https://gitee.com/chunk7/c7-img-holder/raw/master/mappet-wiki/Emitter-Block.png)
+![发射器方块](https://i.loli.net/2021/06/06/SdDf71qnULe3lMb.png)
 
 ## 配置
 
 要对发射器方块进行配置，需要将方块放置到某处，并对着它右键。你将会看到如下界面：
 
-![发射器-条件编辑器](https://gitee.com/chunk7/c7-img-holder/raw/master/mappet-wiki/Emitter-Block-Condition.png)
+![发射器-条件编辑器](https://i.loli.net/2021/06/06/FPNAT2tUrw1nQ7C.png)-Condition.png)
 
 你也可以切换至表达式编辑器，直接输入表达式：
 
-![发射器-表达式编辑器](https://gitee.com/chunk7/c7-img-holder/raw/master/mappet-wiki/Emitter-Block-Expression.png)
+![发射器-表达式编辑器](https://i.loli.net/2021/06/06/Mp4ne3KGibD6o5I.png)
 
 ### 表达式
 

@@ -8,7 +8,7 @@
 
 当你选中或创建了一个合成表后，你就会看到一个类似这样的编辑器：
 
-![合成表编辑器](https://gitee.com/chunk7/c7-img-holder/raw/master/mappet-wiki/Crafting-Table-Editor.png)
+![合成表编辑器](https://i.loli.net/2021/06/06/R69CNM7cSozAQt1.png)
 
 ### 合成表标题
 

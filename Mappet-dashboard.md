@@ -2,7 +2,7 @@ Mappet 仪表盘是一个特殊的 GUI 界面，用于让地图制作者管理�
 
 可以通过 **按下键盘的** `=` 键（默认按键）来打开仪表盘。若无法打开，请在 选项 > 控制 中，检查 **Mappet 创造模式仪表盘** 快捷键是否冲突。
 
-![Mappet 仪表盘中的事件编辑器](https://gitee.com/chunk7/c7-img-holder/raw/master/mappet-wiki/Mappet-Dashboard-EventEditor.png)
+![Mappet 仪表盘中的事件编辑器](https://i.loli.net/2021/06/06/a7vHextsw4KnDyQ.png)
 
 ## 管理数据
 
@@ -12,8 +12,8 @@ Mappet 仪表盘是一个特殊的 GUI 界面，用于让地图制作者管理�
 
 通过上面的 4 个图标，可以让你进行添加（➕）、复制、重命名（✏️）和移除（➖）的操作。
 
-![侧边栏](https://gitee.com/chunk7/c7-img-holder/raw/master/mappet-wiki/Sidebar-DB.png)
+![侧边栏](https://i.loli.net/2021/06/06/zRcexifMPpjs14F.png)
 
 在侧边栏的左上角，还有一个箭头图标，用于打开或收起列表侧边栏。或者，你也可以按下键盘上的 `N` 键，来控制侧边栏的显示。
 
-![侧边栏按钮](https://gitee.com/chunk7/c7-img-holder/raw/master/mappet-wiki/Sidebar-Icon.png)
+![侧边栏按钮](https://i.loli.net/2021/06/06/GWEDM5jFwSB8VkO.png)

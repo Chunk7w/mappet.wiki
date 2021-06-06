@@ -7,7 +7,7 @@
 
 你可以在 Mappet 的创造模式物品栏获取区域方块。
 
-![区域方块](https://gitee.com/chunk7/c7-img-holder/raw/master/mappet-wiki/Region-Block.png)
+![区域方块](https://i.loli.net/2021/06/06/cUuzfn2khlo3J4C.png)
 
 ### 搜寻区域方块
 

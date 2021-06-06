@@ -8,7 +8,7 @@
 
 当你选中或创建了一个任务后，你就会看到一个类似这样的编辑器：
 
-![任务编辑器](https://gitee.com/chunk7/c7-img-holder/raw/master/mappet-wiki/Quest-Editor.png)
+![任务编辑器](https://i.loli.net/2021/06/06/WTJvnDMeh9Epj6i.png)
 
 ### 任务的标题与描述
 
@@ -16,7 +16,7 @@
 
 它们会在对话任务视图中出现，类似于这样：
 
-![任务](https://gitee.com/chunk7/c7-img-holder/raw/master/mappet-wiki/Quests.png)
+![任务](https://i.loli.net/2021/06/06/1uGmqznIYwk3fjB.png)
 
 **注**：为了方便编辑，你可以右键描述文本框，并选择 **全屏编辑...**
 
@@ -32,7 +32,7 @@
 
 **可以取消** 开关，用于定义玩家是否可以在玩家记录表中拒绝该任务。如果任务不能取消，则拒绝按钮将无法点击：
 
-![取消按钮不可用](https://gitee.com/chunk7/c7-img-holder/raw/master/mappet-wiki/Decline-Button-Dead.png)
+![取消按钮不可用](https://i.loli.net/2021/06/06/M7FEBWA56DekIOc.png)
 
 ### 目标
 
