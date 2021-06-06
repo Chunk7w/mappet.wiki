@@ -19,7 +19,7 @@
 
 要对区域方块进行配置，需要将方块放置到某处，并对着它右键。你将会看到如下界面：
 
-![区域方块编辑面板](https://gitee.com/chunk7/c7-img-holder/raw/master/mappet-wiki/Region-Block-Edit-Panel.png)
+![区域方块编辑面板](https://i.loli.net/2021/06/06/RafeM3OsdAcFwVX.png)
 
 ### 能否通过
 
