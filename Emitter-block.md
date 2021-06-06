@@ -12,7 +12,7 @@
 
 要对发射器方块进行配置，需要将方块放置到某处，并对着它右键。你将会看到如下界面：
 
-![发射器-条件编辑器](https://i.loli.net/2021/06/06/FPNAT2tUrw1nQ7C.png)-Condition.png)
+![发射器-条件编辑器](https://i.loli.net/2021/06/06/FPNAT2tUrw1nQ7C.png)
 
 你也可以切换至表达式编辑器，直接输入表达式：
 
